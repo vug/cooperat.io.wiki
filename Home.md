@@ -7,7 +7,7 @@
 
 # To Read
 - https://websockets.readthedocs.io/en/stable/intro.html#common-patterns
-- 
+- [Async IO in Python: A Complete Walkthrough – Real Python](https://realpython.com/async-io-python/)
 - [Debugging](https://websockets.readthedocs.io/en/stable/cheatsheet.html#debugging) Websockets via `logging`
   - Similarly, Debugging Asyncio via [Logging](https://docs.python.org/3/library/asyncio-dev.html#logging)
 - [Socket Programming in Python \(Guide\) – Real Python](https://realpython.com/python-sockets/)
