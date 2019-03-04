@@ -1,4 +1,4 @@
-- file:///C:/Users/veliu/Documents/repos/cooperat-io/study_01_render_state/client.html
+- file:///C:/Users/veliu/Documents/repos/cooperat-io/client.html
 
 # Documentation
 - [asyncio — Asynchronous I/O — Python 3\.7\.2 documentation](https://docs.python.org/3/library/asyncio.html)
@@ -14,6 +14,8 @@
 - [A guide to asynchronous programming in Python with asyncio](https://medium.freecodecamp.org/a-guide-to-asynchronous-programming-in-python-with-asyncio-232e2afa44f6)
 
 # Log
+- Upgrade main conda environment from 3.6 to 3.7: `conda install python=3.7`
+  - [Python 3\.7 Package Build Out & Miniconda Release \- Anaconda](https://www.anaconda.com/python-3-7-package-build-out-miniconda-release/)
 - [How to commit? · Issue \#375 · eamodio/vscode\-gitlens](https://github.com/eamodio/vscode-gitlens/issues/375) GitLens extension does not have commit. :-) Use default, included "Source Control" panel for commits.
 - [Specific linters](https://code.visualstudio.com/docs/python/linting#_specific-linters) Find flake8 settings to increase line length limit.
 - [black not producing flake8 compatible code · Issue \#113 · ambv/black](https://github.com/ambv/black/issues/113) black allows longer lines than flake8 expects.
