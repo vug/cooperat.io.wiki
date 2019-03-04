@@ -14,6 +14,7 @@
 - [A guide to asynchronous programming in Python with asyncio](https://medium.freecodecamp.org/a-guide-to-asynchronous-programming-in-python-with-asyncio-232e2afa44f6)
 
 # Log
+- [Yury Selivanov \- Asyncio in Python 3.7 and 3.8 \- YouTube](https://www.youtube.com/watch?v=ReXxO_azV-w)
 - Upgrade main conda environment from 3.6 to 3.7: `conda install python=3.7`
   - [Python 3\.7 Package Build Out & Miniconda Release \- Anaconda](https://www.anaconda.com/python-3-7-package-build-out-miniconda-release/)
 - [How to commit? · Issue \#375 · eamodio/vscode\-gitlens](https://github.com/eamodio/vscode-gitlens/issues/375) GitLens extension does not have commit. :-) Use default, included "Source Control" panel for commits.
