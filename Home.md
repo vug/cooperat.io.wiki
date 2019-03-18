@@ -1,5 +1,50 @@
 - file:///C:/Users/veliu/Documents/repos/cooperat-io/client.html
 
+# Installation on server
+
+```
+# connect to my server from desktop/laptop
+ssh ugur_ec2
+# Update package list
+sudo apt update
+sudo apt install software-properties-common
+# Add repository from where to pull Python 3.7 binary
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+
+# Install Python 3.7
+sudo apt install python3.7 python3.7-venv
+# now `python3.7` should run Python3.
+# Create Python virtual environment for the project
+mkdir ~/envs  # if not exists
+python3.7 -m venv ~/envs/cooperatio
+source ~/envs/cooperatio/bin/activate
+# test existence of pip in new environment
+which pip  # returned `/home/ubuntu/envs/cooperatio/bin/pip`
+sudo pip3 install --upgrade pip
+# install the only requirement
+sudo pip install websockets  # I shouldn't have to need `sudo` here >:(
+
+cd ~
+git clone https://github.com/vug/cooperat.io.git
+cd cooperat.io
+source ~/envs/cooperatio/bin/activate
+python server.py
+```
+
+# Nginx stuff
+
+```
+# Create/Edit conf
+sudo vim /etc/nginx/sites-available/cooperatio
+# Create soft link (once)
+sudo ln -s /etc/nginx/sites-available/cooperatio /etc/nginx/sites-enabled/cooperatio
+# test conf
+sudo nginx -t
+# restart nginx 
+sudo systemctl restart nginx
+```
+
 # Documentation
 - [asyncio — Asynchronous I/O — Python 3\.7\.2 documentation](https://docs.python.org/3/library/asyncio.html)
 - [Canvas API \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
@@ -14,6 +59,8 @@
 - [A guide to asynchronous programming in Python with asyncio](https://medium.freecodecamp.org/a-guide-to-asynchronous-programming-in-python-with-asyncio-232e2afa44f6)
 
 # Log
+- [WebSocket proxying](http://nginx.org/en/docs/http/websocket.html)
+- [How To Upgrade to Ubuntu 16\.04 LTS \| DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-ubuntu-16-04-lts)
 - [Yury Selivanov \- Asyncio in Python 3.7 and 3.8 \- YouTube](https://www.youtube.com/watch?v=ReXxO_azV-w)
 - Upgrade main conda environment from 3.6 to 3.7: `conda install python=3.7`
   - [Python 3\.7 Package Build Out & Miniconda Release \- Anaconda](https://www.anaconda.com/python-3-7-package-build-out-miniconda-release/)
