@@ -1,5 +1,11 @@
 - file:///C:/Users/veliu/Documents/repos/cooperat-io/client.html
 
+Command to list the nicknames of players:
+
+```
+cat main.log | sed -rn "s/.*, (\w+) .*/\1/p" | sort | uniq | less
+```
+
 # Installation on server
 
 ```
