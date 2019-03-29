@@ -65,6 +65,7 @@ sudo systemctl restart nginx
 - [A guide to asynchronous programming in Python with asyncio](https://medium.freecodecamp.org/a-guide-to-asynchronous-programming-in-python-with-asyncio-232e2afa44f6)
 
 # Log
+- [ghost game ideas \- Google Docs](https://docs.google.com/document/d/1pcrPPAYuagr_yE4qWUmNq_vzWkgZFTLN5CceGVt-Sj8/edit?ts=5c88810f#heading=h.lm4jmfli1p9j)
 - [WebSocket proxying](http://nginx.org/en/docs/http/websocket.html)
 - [How To Upgrade to Ubuntu 16\.04 LTS \| DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-ubuntu-16-04-lts)
 - [Yury Selivanov \- Asyncio in Python 3.7 and 3.8 \- YouTube](https://www.youtube.com/watch?v=ReXxO_azV-w)
