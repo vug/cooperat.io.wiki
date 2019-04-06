@@ -57,13 +57,20 @@ sudo systemctl restart nginx
 - https://websockets.readthedocs.io
 
 # To Read
+Game Design
+- [Game Design Patterns for Building Friendships \- YouTube](https://www.youtube.com/watch?v=voz6S7ryWC0&t=1s)
+- [Making Your First Game: Minimum Viable Product \- Scope Small, Start Right \- Extra Credits \- YouTube](https://www.youtube.com/watch?v=UvCri1tqIxQ&t=5s)
+WebSockets
 - https://websockets.readthedocs.io/en/stable/intro.html#common-patterns
-- [Async IO in Python: A Complete Walkthrough – Real Python](https://realpython.com/async-io-python/)
 - [Debugging](https://websockets.readthedocs.io/en/stable/cheatsheet.html#debugging) Websockets via `logging`
   - Similarly, Debugging Asyncio via [Logging](https://docs.python.org/3/library/asyncio-dev.html#logging)
 - [Socket Programming in Python \(Guide\) – Real Python](https://realpython.com/python-sockets/)
+Async
+- [Async IO in Python: A Complete Walkthrough – Real Python](https://realpython.com/async-io-python/)
 - [A guide to asynchronous programming in Python with asyncio](https://medium.freecodecamp.org/a-guide-to-asynchronous-programming-in-python-with-asyncio-232e2afa44f6)
-
+- [Async IO in Python: A Complete Walkthrough – Real Python](https://realpython.com/async-io-python/#the-asyncio-package-and-asyncawait)
+- [Python & Async Simplified \- Aeracode](https://www.aeracode.org/2018/02/19/python-async-simplified/)
+- [Speed Up Your Python Program With Concurrency – Real Python](https://realpython.com/python-concurrency/)
 # Log
 - [ghost game ideas \- Google Docs](https://docs.google.com/document/d/1pcrPPAYuagr_yE4qWUmNq_vzWkgZFTLN5CceGVt-Sj8/edit?ts=5c88810f#heading=h.lm4jmfli1p9j)
 - [WebSocket proxying](http://nginx.org/en/docs/http/websocket.html)
